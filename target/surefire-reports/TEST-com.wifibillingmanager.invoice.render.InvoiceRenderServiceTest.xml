@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest" time="0.393" tests="1" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="26"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/ayushraj/Desktop/Bill generation/target/test-classes:/Users/ayushraj/Desktop/Bill generation/target/classes:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-data-mongodb/3.3.5/spring-boot-starter-data-mongodb-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter/3.3.5/spring-boot-starter-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot/3.3.5/spring-boot-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.3.5/spring-boot-autoconfigure-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.3.5/spring-boot-starter-logging-3.3.5.jar:/Users/ayushraj/.m2/repository/ch/qos/logback/logback-classic/1.5.11/logback-classic-1.5.11.jar:/Users/ayushraj/.m2/repository/ch/qos/logback/logback-core/1.5.11/logback-core-1.5.11.jar:/Users/ayushraj/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.23.1/log4j-to-slf4j-2.23.1.jar:/Users/ayushraj/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/Users/ayushraj/.m2/repository/org/slf4j/jul-to-slf4j/2.0.16/jul-to-slf4j-2.0.16.jar:/Users/ayushraj/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/ayushraj/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/ayushraj/.m2/repository/org/mongodb/mongodb-driver-sync/5.0.1/mongodb-driver-sync-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/bson/5.0.1/bson-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/mongodb-driver-core/5.0.1/mongodb-driver-core-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/bson-record-codec/5.0.1/bson-record-codec-5.0.1.jar:/Users/ayushraj/.m2/repository/org/springframework/data/spring-data-mongodb/4.3.5/spring-data-mongodb-4.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-tx/6.1.14/spring-tx-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-context/6.1.14/spring-context-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-beans/6.1.14/spring-beans-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-expression/6.1.14/spring-expression-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/data/spring-data-commons/3.3.5/spring-data-commons-3.3.5.jar:/Users/ayushraj/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.3.5/spring-boot-starter-validation-3.3.5.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.31/tomcat-embed-el-10.1.31.jar:/Users/ayushraj/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/Users/ayushraj/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/Users/ayushraj/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/ayushraj/.m2/repository/com/fasterxml/classmate/1.7.0/classmate-1.7.0.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.3.5/spring-boot-starter-web-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.3.5/spring-boot-starter-json-3.3.5.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.17.2/jackson-datatype-jdk8-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.2/jackson-datatype-jsr310-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.17.2/jackson-module-parameter-names-2.17.2.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.3.5/spring-boot-starter-tomcat-3.3.5.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.31/tomcat-embed-core-10.1.31.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.31/tomcat-embed-websocket-10.1.31.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-web/6.1.14/spring-web-6.1.14.jar:/Users/ayushraj/.m2/repository/io/micrometer/micrometer-observation/1.13.6/micrometer-observation-1.13.6.jar:/Users/ayushraj/.m2/repository/io/micrometer/micrometer-commons/1.13.6/micrometer-commons-1.13.6.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-webmvc/6.1.14/spring-webmvc-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-aop/6.1.14/spring-aop-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-thymeleaf/3.3.5/spring-boot-starter-thymeleaf-3.3.5.jar:/Users/ayushraj/.m2/repository/org/thymeleaf/thymeleaf-spring6/3.1.2.RELEASE/thymeleaf-spring6-3.1.2.RELEASE.jar:/Users/ayushraj/.m2/repository/org/thymeleaf/thymeleaf/3.1.2.RELEASE/thymeleaf-3.1.2.RELEASE.jar:/Users/ayushraj/.m2/repository/org/attoparser/attoparser/2.0.7.RELEASE/attoparser-2.0.7.RELEASE.jar:/Users/ayushraj/.m2/repository/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.3.5/spring-boot-starter-test-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-test/3.3.5/spring-boot-test-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.3.5/spring-boot-test-autoconfigure-3.3.5.jar:/Users/ayushraj/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/ayushraj/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/ayushraj/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/ayushraj/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/ayushraj/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/ayushraj/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/ayushraj/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/ayushraj/.m2/repository/net/bytebuddy/byte-buddy/1.14.19/byte-buddy-1.14.19.jar:/Users/ayushraj/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/Users/ayushraj/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.5/junit-jupiter-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.5/junit-jupiter-api-5.10.5.jar:/Users/ayushraj/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/ayushraj/.m2/repository/org/junit/platform/junit-platform-commons/1.10.5/junit-platform-commons-1.10.5.jar:/Users/ayushraj/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.5/junit-jupiter-params-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.5/junit-jupiter-engine-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/platform/junit-platform-engine/1.10.5/junit-platform-engine-1.10.5.jar:/Users/ayushraj/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/ayushraj/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar:/Users/ayushraj/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/ayushraj/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/ayushraj/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/Users/ayushraj/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-core/6.1.14/spring-core-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-jcl/6.1.14/spring-jcl-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-test/6.1.14/spring-test-6.1.14.jar:/Users/ayushraj/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="26"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/26.0.1/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/ayushraj/Desktop/Bill generation/target/surefire/surefirebooter-20260730223805999_3.jar /Users/ayushraj/Desktop/Bill generation/target/surefire 2026-07-30T22-38-05_947-jvmRun1 surefire-20260730223805999_1tmp surefire_0-20260730223805999_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/ayushraj/Desktop/Bill generation/target/test-classes:/Users/ayushraj/Desktop/Bill generation/target/classes:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-data-mongodb/3.3.5/spring-boot-starter-data-mongodb-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter/3.3.5/spring-boot-starter-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot/3.3.5/spring-boot-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.3.5/spring-boot-autoconfigure-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.3.5/spring-boot-starter-logging-3.3.5.jar:/Users/ayushraj/.m2/repository/ch/qos/logback/logback-classic/1.5.11/logback-classic-1.5.11.jar:/Users/ayushraj/.m2/repository/ch/qos/logback/logback-core/1.5.11/logback-core-1.5.11.jar:/Users/ayushraj/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.23.1/log4j-to-slf4j-2.23.1.jar:/Users/ayushraj/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/Users/ayushraj/.m2/repository/org/slf4j/jul-to-slf4j/2.0.16/jul-to-slf4j-2.0.16.jar:/Users/ayushraj/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/ayushraj/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/ayushraj/.m2/repository/org/mongodb/mongodb-driver-sync/5.0.1/mongodb-driver-sync-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/bson/5.0.1/bson-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/mongodb-driver-core/5.0.1/mongodb-driver-core-5.0.1.jar:/Users/ayushraj/.m2/repository/org/mongodb/bson-record-codec/5.0.1/bson-record-codec-5.0.1.jar:/Users/ayushraj/.m2/repository/org/springframework/data/spring-data-mongodb/4.3.5/spring-data-mongodb-4.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-tx/6.1.14/spring-tx-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-context/6.1.14/spring-context-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-beans/6.1.14/spring-beans-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-expression/6.1.14/spring-expression-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/data/spring-data-commons/3.3.5/spring-data-commons-3.3.5.jar:/Users/ayushraj/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.3.5/spring-boot-starter-validation-3.3.5.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.31/tomcat-embed-el-10.1.31.jar:/Users/ayushraj/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/Users/ayushraj/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/Users/ayushraj/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/ayushraj/.m2/repository/com/fasterxml/classmate/1.7.0/classmate-1.7.0.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.3.5/spring-boot-starter-web-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.3.5/spring-boot-starter-json-3.3.5.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.17.2/jackson-databind-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.17.2/jackson-annotations-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.17.2/jackson-core-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.17.2/jackson-datatype-jdk8-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.17.2/jackson-datatype-jsr310-2.17.2.jar:/Users/ayushraj/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.17.2/jackson-module-parameter-names-2.17.2.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.3.5/spring-boot-starter-tomcat-3.3.5.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.31/tomcat-embed-core-10.1.31.jar:/Users/ayushraj/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.31/tomcat-embed-websocket-10.1.31.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-web/6.1.14/spring-web-6.1.14.jar:/Users/ayushraj/.m2/repository/io/micrometer/micrometer-observation/1.13.6/micrometer-observation-1.13.6.jar:/Users/ayushraj/.m2/repository/io/micrometer/micrometer-commons/1.13.6/micrometer-commons-1.13.6.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-webmvc/6.1.14/spring-webmvc-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-aop/6.1.14/spring-aop-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-thymeleaf/3.3.5/spring-boot-starter-thymeleaf-3.3.5.jar:/Users/ayushraj/.m2/repository/org/thymeleaf/thymeleaf-spring6/3.1.2.RELEASE/thymeleaf-spring6-3.1.2.RELEASE.jar:/Users/ayushraj/.m2/repository/org/thymeleaf/thymeleaf/3.1.2.RELEASE/thymeleaf-3.1.2.RELEASE.jar:/Users/ayushraj/.m2/repository/org/attoparser/attoparser/2.0.7.RELEASE/attoparser-2.0.7.RELEASE.jar:/Users/ayushraj/.m2/repository/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.3.5/spring-boot-starter-test-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-test/3.3.5/spring-boot-test-3.3.5.jar:/Users/ayushraj/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.3.5/spring-boot-test-autoconfigure-3.3.5.jar:/Users/ayushraj/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/ayushraj/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/ayushraj/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/ayushraj/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/ayushraj/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/ayushraj/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/ayushraj/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/ayushraj/.m2/repository/net/bytebuddy/byte-buddy/1.14.19/byte-buddy-1.14.19.jar:/Users/ayushraj/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/Users/ayushraj/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.5/junit-jupiter-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.5/junit-jupiter-api-5.10.5.jar:/Users/ayushraj/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/ayushraj/.m2/repository/org/junit/platform/junit-platform-commons/1.10.5/junit-platform-commons-1.10.5.jar:/Users/ayushraj/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.5/junit-jupiter-params-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.5/junit-jupiter-engine-5.10.5.jar:/Users/ayushraj/.m2/repository/org/junit/platform/junit-platform-engine/1.10.5/junit-platform-engine-1.10.5.jar:/Users/ayushraj/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/Users/ayushraj/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar:/Users/ayushraj/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/ayushraj/.m2/repository/org/mockito/mockito-junit-jupiter/5.11.0/mockito-junit-jupiter-5.11.0.jar:/Users/ayushraj/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/Users/ayushraj/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-core/6.1.14/spring-core-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-jcl/6.1.14/spring-jcl-6.1.14.jar:/Users/ayushraj/.m2/repository/org/springframework/spring-test/6.1.14/spring-test-6.1.14.jar:/Users/ayushraj/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/ayushraj"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/26.0.1/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/ayushraj/Desktop/Bill generation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/ayushraj/Desktop/Bill generation/target/surefire/surefirebooter-20260730223805999_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="26.0.1"/>
+    <property name="user.name" value="ayushraj"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.5.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/ayushraj/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/vg/rlqhz2p12mj8hpb5z6p6j_9w0000gn/T/"/>
+    <property name="java.version" value="26.0.1"/>
+    <property name="user.dir" value="/Users/ayushraj/Desktop/Bill generation"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/ayushraj/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="26.0.1"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="70.0"/>
+  </properties>
+  <testcase name="renderInvoiceHtmlUsesSnapshotsAndInvoiceAmounts" classname="com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest" time="0.39">
+    <failure message="&#10;Expecting actual:&#10;  &quot;&lt;!DOCTYPE html&gt;&#10;&lt;html lang=&quot;en&quot;&gt;&#10;&lt;head&gt;&#10;    &lt;meta charset=&quot;UTF-8&quot;&gt;&#10;    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;&#10;    &lt;title&gt;Invoice NSPL-INV000001&lt;/title&gt;&#10;    &lt;style&gt;&#10;        table {&#10;            border-collapse: collapse;&#10;            width: 100%;&#10;        }&#10;&#10;        th,&#10;        td {&#10;            border: 1px solid #000;&#10;            padding: 6px;&#10;            text-align: left;&#10;        }&#10;    &lt;/style&gt;&#10;&lt;/head&gt;&#10;&lt;body&gt;&#10;&lt;header&gt;&#10;    &lt;figure&gt;&#10;        &lt;img src=&quot;&quot; alt=&quot;Company Logo&quot; width=&quot;120&quot; height=&quot;60&quot;&gt;&#10;        &lt;figcaption&gt;Company Logo&lt;/figcaption&gt;&#10;    &lt;/figure&gt;&#10;    &lt;h1&gt;Net Speed Pvt Ltd&lt;/h1&gt;&#10;    &lt;address&gt;&#10;        &lt;p&gt;&lt;/p&gt;&#10;        &lt;p&gt;Phone: &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&#10;        &lt;p&gt;Email: &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&#10;        &lt;p&gt;Website: &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&#10;        &lt;p&gt;GST Number: &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&#10;        &lt;p&gt;PAN Number: &lt;span&gt;&lt;/span&gt;&lt;/p&gt;&#10;    &lt;/address&gt;&#10;&lt;/header&gt;&#10;&#10;&lt;main&gt;&#10;    &lt;section aria-labelledby=&quot;invoice-information&quot;&gt;&#10;        &lt;h2 id=&quot;invoice-information&quot;&gt;Invoice Information&lt;/h2&gt;&#10;        &lt;dl&gt;&#10;            &lt;dt&gt;Invoice Number&lt;/dt&gt;&#10;            &lt;dd&gt;NSPL-INV000001&lt;/dd&gt;&#10;            &lt;dt&gt;Invoice Date&lt;/dt&gt;&#10;            &lt;dd&gt;2026-07-02&lt;/dd&gt;&#10;            &lt;dt&gt;Due Date&lt;/dt&gt;&#10;            &lt;dd&gt;2026-08-10&lt;/dd&gt;&#10;            &lt;dt&gt;Billing Start Date&lt;/dt&gt;&#10;            &lt;dd&gt;2026-07-01&lt;/dd&gt;&#10;            &lt;dt&gt;Billing End Date&lt;/dt&gt;&#10;            &lt;dd&gt;2026-07-31&lt;/dd&gt;&#10;        &lt;/dl&gt;&#10;    &lt;/section&gt;&#10;&#10;    &lt;section aria-labelledby=&quot;customer-information&quot;&gt;&#10;        &lt;h2 id=&quot;customer-information&quot;&gt;Customer Information&lt;/h2&gt;&#10;        &lt;dl&gt;&#10;            &lt;dt&gt;Customer Name&lt;/dt&gt;&#10;            &lt;dd&gt;Test Customer&lt;/dd&gt;&#10;            &lt;dt&gt;Customer ID&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Existing Customer ID&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Connection ID&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Internet Speed&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Phone Number&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Address&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;        &lt;/dl&gt;&#10;    &lt;/section&gt;&#10;&#10;    &lt;section aria-labelledby=&quot;billing-table&quot;&gt;&#10;        &lt;h2 id=&quot;billing-table&quot;&gt;Billing Table&lt;/h2&gt;&#10;        &lt;table&gt;&#10;            &lt;thead&gt;&#10;            &lt;tr&gt;&#10;                &lt;th scope=&quot;col&quot;&gt;Description&lt;/th&gt;&#10;                &lt;th scope=&quot;col&quot;&gt;Billing Period&lt;/th&gt;&#10;                &lt;th scope=&quot;col&quot;&gt;Base Amount&lt;/th&gt;&#10;            &lt;/tr&gt;&#10;            &lt;/thead&gt;&#10;            &lt;tbody&gt;&#10;            &lt;tr&gt;&#10;                &lt;td&gt;Internet service charges&lt;/td&gt;&#10;                &lt;td&gt;2026-07-01 to 2026-07-31&lt;/td&gt;&#10;                &lt;td&gt;1000.00&lt;/td&gt;&#10;            &lt;/tr&gt;&#10;            &lt;/tbody&gt;&#10;        &lt;/table&gt;&#10;&#10;        &lt;dl&gt;&#10;            &lt;dt&gt;CGST&lt;/dt&gt;&#10;            &lt;dd&gt;90.00&lt;/dd&gt;&#10;            &lt;dt&gt;SGST&lt;/dt&gt;&#10;            &lt;dd&gt;90.00&lt;/dd&gt;&#10;            &lt;dt&gt;Round Off&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Final Amount&lt;/dt&gt;&#10;            &lt;dd&gt;1180&lt;/dd&gt;&#10;        &lt;/dl&gt;&#10;    &lt;/section&gt;&#10;&#10;    &lt;section aria-labelledby=&quot;payment-information&quot;&gt;&#10;        &lt;h2 id=&quot;payment-information&quot;&gt;Payment Information&lt;/h2&gt;&#10;        &lt;dl&gt;&#10;            &lt;dt&gt;Bank Name&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Account Holder&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;Account Number&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;IFSC&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;            &lt;dt&gt;UPI ID&lt;/dt&gt;&#10;            &lt;dd&gt;&lt;/dd&gt;&#10;        &lt;/dl&gt;&#10;        &lt;figure&gt;&#10;            &lt;img src=&quot;&quot; alt=&quot;QR Code&quot; width=&quot;120&quot; height=&quot;120&quot;&gt;&#10;            &lt;figcaption&gt;QR Code&lt;/figcaption&gt;&#10;        &lt;/figure&gt;&#10;    &lt;/section&gt;&#10;&#10;    &lt;section aria-labelledby=&quot;terms-and-conditions&quot;&gt;&#10;        &lt;h2 id=&quot;terms-and-conditions&quot;&gt;Terms &amp;amp; Conditions&lt;/h2&gt;&#10;        &lt;p&gt;Payment is due on or before the due date. Please include the invoice number with your payment.&lt;/p&gt;&#10;    &lt;/section&gt;&#10;&lt;/main&gt;&#10;&#10;&lt;footer&gt;&#10;    &lt;p&gt;Thank you for your business.&lt;/p&gt;&#10;&lt;/footer&gt;&#10;&lt;/body&gt;&#10;&lt;/html&gt;&#10;&quot;&#10;to contain:&#10;  &quot;180.00&quot; " type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+
+Expecting actual:
+  "<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice NSPL-INV000001</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 6px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <figure>
+        <img src="" alt="Company Logo" width="120" height="60">
+        <figcaption>Company Logo</figcaption>
+    </figure>
+    <h1>Net Speed Pvt Ltd</h1>
+    <address>
+        <p></p>
+        <p>Phone: <span></span></p>
+        <p>Email: <span></span></p>
+        <p>Website: <span></span></p>
+        <p>GST Number: <span></span></p>
+        <p>PAN Number: <span></span></p>
+    </address>
+</header>
+
+<main>
+    <section aria-labelledby="invoice-information">
+        <h2 id="invoice-information">Invoice Information</h2>
+        <dl>
+            <dt>Invoice Number</dt>
+            <dd>NSPL-INV000001</dd>
+            <dt>Invoice Date</dt>
+            <dd>2026-07-02</dd>
+            <dt>Due Date</dt>
+            <dd>2026-08-10</dd>
+            <dt>Billing Start Date</dt>
+            <dd>2026-07-01</dd>
+            <dt>Billing End Date</dt>
+            <dd>2026-07-31</dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="customer-information">
+        <h2 id="customer-information">Customer Information</h2>
+        <dl>
+            <dt>Customer Name</dt>
+            <dd>Test Customer</dd>
+            <dt>Customer ID</dt>
+            <dd></dd>
+            <dt>Existing Customer ID</dt>
+            <dd></dd>
+            <dt>Connection ID</dt>
+            <dd></dd>
+            <dt>Internet Speed</dt>
+            <dd></dd>
+            <dt>Phone Number</dt>
+            <dd></dd>
+            <dt>Address</dt>
+            <dd></dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="billing-table">
+        <h2 id="billing-table">Billing Table</h2>
+        <table>
+            <thead>
+            <tr>
+                <th scope="col">Description</th>
+                <th scope="col">Billing Period</th>
+                <th scope="col">Base Amount</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Internet service charges</td>
+                <td>2026-07-01 to 2026-07-31</td>
+                <td>1000.00</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <dl>
+            <dt>CGST</dt>
+            <dd>90.00</dd>
+            <dt>SGST</dt>
+            <dd>90.00</dd>
+            <dt>Round Off</dt>
+            <dd></dd>
+            <dt>Final Amount</dt>
+            <dd>1180</dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="payment-information">
+        <h2 id="payment-information">Payment Information</h2>
+        <dl>
+            <dt>Bank Name</dt>
+            <dd></dd>
+            <dt>Account Holder</dt>
+            <dd></dd>
+            <dt>Account Number</dt>
+            <dd></dd>
+            <dt>IFSC</dt>
+            <dd></dd>
+            <dt>UPI ID</dt>
+            <dd></dd>
+        </dl>
+        <figure>
+            <img src="" alt="QR Code" width="120" height="120">
+            <figcaption>QR Code</figcaption>
+        </figure>
+    </section>
+
+    <section aria-labelledby="terms-and-conditions">
+        <h2 id="terms-and-conditions">Terms &amp; Conditions</h2>
+        <p>Payment is due on or before the due date. Please include the invoice number with your payment.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Thank you for your business.</p>
+</footer>
+</body>
+</html>
+"
+to contain:
+  "180.00" 
+	at com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest.renderInvoiceHtmlUsesSnapshotsAndInvoiceAmounts(InvoiceRenderServiceTest.java:45)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+]]></failure>
+  </testcase>
+</testsuite>

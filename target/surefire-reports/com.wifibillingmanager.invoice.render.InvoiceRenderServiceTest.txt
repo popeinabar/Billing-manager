@@ -1,0 +1,152 @@
+-------------------------------------------------------------------------------
+Test set: com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.393 s <<< FAILURE! -- in com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest
+com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest.renderInvoiceHtmlUsesSnapshotsAndInvoiceAmounts -- Time elapsed: 0.390 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting actual:
+  "<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice NSPL-INV000001</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 6px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <figure>
+        <img src="" alt="Company Logo" width="120" height="60">
+        <figcaption>Company Logo</figcaption>
+    </figure>
+    <h1>Net Speed Pvt Ltd</h1>
+    <address>
+        <p></p>
+        <p>Phone: <span></span></p>
+        <p>Email: <span></span></p>
+        <p>Website: <span></span></p>
+        <p>GST Number: <span></span></p>
+        <p>PAN Number: <span></span></p>
+    </address>
+</header>
+
+<main>
+    <section aria-labelledby="invoice-information">
+        <h2 id="invoice-information">Invoice Information</h2>
+        <dl>
+            <dt>Invoice Number</dt>
+            <dd>NSPL-INV000001</dd>
+            <dt>Invoice Date</dt>
+            <dd>2026-07-02</dd>
+            <dt>Due Date</dt>
+            <dd>2026-08-10</dd>
+            <dt>Billing Start Date</dt>
+            <dd>2026-07-01</dd>
+            <dt>Billing End Date</dt>
+            <dd>2026-07-31</dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="customer-information">
+        <h2 id="customer-information">Customer Information</h2>
+        <dl>
+            <dt>Customer Name</dt>
+            <dd>Test Customer</dd>
+            <dt>Customer ID</dt>
+            <dd></dd>
+            <dt>Existing Customer ID</dt>
+            <dd></dd>
+            <dt>Connection ID</dt>
+            <dd></dd>
+            <dt>Internet Speed</dt>
+            <dd></dd>
+            <dt>Phone Number</dt>
+            <dd></dd>
+            <dt>Address</dt>
+            <dd></dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="billing-table">
+        <h2 id="billing-table">Billing Table</h2>
+        <table>
+            <thead>
+            <tr>
+                <th scope="col">Description</th>
+                <th scope="col">Billing Period</th>
+                <th scope="col">Base Amount</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Internet service charges</td>
+                <td>2026-07-01 to 2026-07-31</td>
+                <td>1000.00</td>
+            </tr>
+            </tbody>
+        </table>
+
+        <dl>
+            <dt>CGST</dt>
+            <dd>90.00</dd>
+            <dt>SGST</dt>
+            <dd>90.00</dd>
+            <dt>Round Off</dt>
+            <dd></dd>
+            <dt>Final Amount</dt>
+            <dd>1180</dd>
+        </dl>
+    </section>
+
+    <section aria-labelledby="payment-information">
+        <h2 id="payment-information">Payment Information</h2>
+        <dl>
+            <dt>Bank Name</dt>
+            <dd></dd>
+            <dt>Account Holder</dt>
+            <dd></dd>
+            <dt>Account Number</dt>
+            <dd></dd>
+            <dt>IFSC</dt>
+            <dd></dd>
+            <dt>UPI ID</dt>
+            <dd></dd>
+        </dl>
+        <figure>
+            <img src="" alt="QR Code" width="120" height="120">
+            <figcaption>QR Code</figcaption>
+        </figure>
+    </section>
+
+    <section aria-labelledby="terms-and-conditions">
+        <h2 id="terms-and-conditions">Terms &amp; Conditions</h2>
+        <p>Payment is due on or before the due date. Please include the invoice number with your payment.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Thank you for your business.</p>
+</footer>
+</body>
+</html>
+"
+to contain:
+  "180.00" 
+	at com.wifibillingmanager.invoice.render.InvoiceRenderServiceTest.renderInvoiceHtmlUsesSnapshotsAndInvoiceAmounts(InvoiceRenderServiceTest.java:45)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+
